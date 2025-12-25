@@ -1,0 +1,1303 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boostly - Propulsez Votre Restaurant en TOP 3 Google</title>
+    <meta name="description" content="Boostly optimise votre fiche Google Business. Visibilité maximale en 15 jours. À partir de 1200€.">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap');
+        
+        :root {
+            --primary: #FF3D00;
+            --primary-dark: #D32F00;
+            --accent: #FFD700;
+            --dark: #0D0D0D;
+            --dark-light: #1A1A1A;
+            --gray: #808080;
+            --light: #F5F5F5;
+            --white: #FFFFFF;
+            --success: #00E676;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--dark);
+            color: var(--white);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* HERO */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            background: radial-gradient(ellipse at top right, rgba(255, 61, 0, 0.15), transparent 50%),
+                        radial-gradient(ellipse at bottom left, rgba(255, 215, 0, 0.1), transparent 50%);
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+            padding: 120px 0;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255, 61, 0, 0.1);
+            border: 1px solid rgba(255, 61, 0, 0.3);
+            color: var(--primary);
+            padding: 8px 16px;
+            border-radius: 24px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 24px;
+            animation: slideDown 0.8s ease;
+        }
+
+        @keyframes slideDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 {
+            font-size: clamp(48px, 7vw, 72px);
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 24px;
+            animation: slideUp 0.8s ease 0.2s both;
+        }
+
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .subtitle {
+            font-size: 20px;
+            color: var(--gray);
+            margin-bottom: 40px;
+            line-height: 1.6;
+            animation: slideUp 0.8s ease 0.4s both;
+        }
+
+        .stats-row {
+            display: flex;
+            gap: 48px;
+            margin: 48px 0;
+            animation: slideUp 0.8s ease 0.6s both;
+        }
+
+        .stat-item h3 {
+            font-size: 48px;
+            font-weight: 800;
+            color: var(--primary);
+            line-height: 1;
+            margin-bottom: 8px;
+        }
+
+        .stat-item p {
+            font-size: 14px;
+            color: var(--gray);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 16px;
+            margin-top: 48px;
+            animation: slideUp 0.8s ease 0.8s both;
+        }
+
+        .btn {
+            padding: 18px 36px;
+            border-radius: 12px;
+            font-size: 16px;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: var(--white);
+            box-shadow: 0 8px 24px rgba(255, 61, 0, 0.3);
+        }
+
+        .btn-primary:hover {
+            background: var(--primary-dark);
+            transform: translateY(-4px);
+            box-shadow: 0 12px 32px rgba(255, 61, 0, 0.4);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--white);
+            border: 2px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: var(--white);
+        }
+
+        .hero-visual {
+            position: relative;
+            animation: slideUp 0.8s ease 0.4s both;
+        }
+
+        .visual-card {
+            background: var(--dark-light);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 24px;
+            padding: 48px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .visual-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+        }
+
+        .metric-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .metric {
+            text-align: center;
+            padding: 24px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 16px;
+            transition: transform 0.3s ease;
+        }
+
+        .metric:hover {
+            transform: translateY(-4px);
+        }
+
+        .metric-value {
+            font-size: 36px;
+            font-weight: 800;
+            color: var(--primary);
+            line-height: 1;
+            margin-bottom: 8px;
+        }
+
+        .metric-label {
+            font-size: 12px;
+            color: var(--gray);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* SECTIONS */
+        section {
+            padding: 120px 0;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 80px;
+        }
+
+        .section-tag {
+            color: var(--primary);
+            font-size: 14px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 16px;
+        }
+
+        .section-title {
+            font-size: clamp(36px, 5vw, 56px);
+            font-weight: 800;
+            margin-bottom: 24px;
+        }
+
+        .section-desc {
+            font-size: 18px;
+            color: var(--gray);
+            max-width: 640px;
+            margin: 0 auto;
+        }
+
+        /* PROBLEMS */
+        .problems {
+            background: var(--dark-light);
+        }
+
+        .problems-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 32px;
+        }
+
+        .problem-card {
+            background: var(--dark);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 40px;
+            transition: all 0.3s ease;
+        }
+
+        .problem-card:hover {
+            border-color: var(--primary);
+            transform: translateY(-8px);
+        }
+
+        .problem-number {
+            font-size: 56px;
+            font-weight: 800;
+            color: var(--primary);
+            line-height: 1;
+            margin-bottom: 24px;
+        }
+
+        .problem-card h3 {
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+
+        .problem-card p {
+            color: var(--gray);
+            line-height: 1.7;
+        }
+
+        /* SOLUTION */
+        .solution-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .solution-visual {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            border-radius: 24px;
+            padding: 56px;
+            box-shadow: 0 24px 48px rgba(255, 61, 0, 0.3);
+        }
+
+        .stats-display {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 32px;
+            text-align: center;
+        }
+
+        .stat-display {
+            position: relative;
+        }
+
+        .stat-display:not(:last-child)::after {
+            content: '';
+            position: absolute;
+            right: -16px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 2px;
+            height: 64px;
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .stat-display h4 {
+            font-size: 48px;
+            font-weight: 800;
+            color: var(--white);
+            line-height: 1;
+            margin-bottom: 8px;
+        }
+
+        .stat-display p {
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.8);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .feature-list {
+            list-style: none;
+            margin: 40px 0;
+        }
+
+        .feature-list li {
+            padding: 16px 0;
+            display: flex;
+            align-items: start;
+            gap: 16px;
+            font-size: 17px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .feature-list li::before {
+            content: '✓';
+            color: var(--success);
+            font-size: 24px;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+
+        /* OFFERS */
+        .offers {
+            background: var(--dark-light);
+        }
+
+        .offers-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 32px;
+        }
+
+        .offer-card {
+            background: var(--dark);
+            border: 2px solid rgba(255, 255, 255, 0.1);
+            border-radius: 24px;
+            padding: 48px 40px;
+            position: relative;
+            transition: all 0.3s ease;
+        }
+
+        .offer-card:hover {
+            border-color: var(--primary);
+            transform: translateY(-8px);
+        }
+
+        .offer-card.featured {
+            border-color: var(--primary);
+            transform: scale(1.05);
+        }
+
+        .popular-badge {
+            position: absolute;
+            top: -16px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--primary);
+            color: var(--white);
+            padding: 6px 20px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .offer-tag {
+            color: var(--primary);
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 12px;
+        }
+
+        .offer-card h3 {
+            font-size: 32px;
+            font-weight: 800;
+            margin-bottom: 16px;
+        }
+
+        .price {
+            font-size: 56px;
+            font-weight: 800;
+            color: var(--primary);
+            line-height: 1;
+            margin: 24px 0;
+        }
+
+        .offer-desc {
+            color: var(--gray);
+            margin-bottom: 32px;
+        }
+
+        .offer-features {
+            list-style: none;
+            margin: 32px 0;
+        }
+
+        .offer-features li {
+            padding: 12px 0;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 15px;
+        }
+
+        .offer-features li::before {
+            content: '✓';
+            color: var(--success);
+            font-size: 18px;
+            font-weight: 700;
+        }
+
+        .offer-cta {
+            width: 100%;
+            justify-content: center;
+            margin-top: 32px;
+        }
+
+        /* PROCESS */
+        .timeline {
+            max-width: 1000px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(180deg, var(--primary), var(--accent));
+            transform: translateX(-50%);
+        }
+
+        .timeline-item {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            margin-bottom: 80px;
+            position: relative;
+        }
+
+        .timeline-item:nth-child(even) .timeline-content {
+            order: 2;
+        }
+
+        .timeline-number {
+            position: absolute;
+            left: 50%;
+            top: 0;
+            transform: translateX(-50%);
+            width: 72px;
+            height: 72px;
+            background: var(--primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            font-weight: 800;
+            color: var(--white);
+            box-shadow: 0 0 0 8px var(--dark);
+            z-index: 2;
+        }
+
+        .timeline-content {
+            background: var(--dark-light);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 40px;
+        }
+
+        .timeline-tag {
+            color: var(--primary);
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 12px;
+        }
+
+        .timeline-content h3 {
+            font-size: 28px;
+            font-weight: 800;
+            margin-bottom: 16px;
+        }
+
+        .timeline-content p {
+            color: var(--gray);
+            line-height: 1.7;
+        }
+
+        /* FAQ */
+        .faq {
+            background: var(--dark-light);
+        }
+
+        .faq-list {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: var(--dark);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            margin-bottom: 16px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .faq-item:hover {
+            border-color: var(--primary);
+        }
+
+        .faq-question {
+            padding: 28px 32px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 18px;
+            font-weight: 600;
+        }
+
+        .faq-icon {
+            font-size: 24px;
+            color: var(--primary);
+            transition: transform 0.3s ease;
+        }
+
+        .faq-item.active .faq-icon {
+            transform: rotate(45deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+            padding: 0 32px 28px;
+        }
+
+        .faq-answer p {
+            color: var(--gray);
+            line-height: 1.7;
+        }
+
+        /* CTA FINAL */
+        .cta-final {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-final::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: repeating-linear-gradient(
+                45deg,
+                transparent,
+                transparent 20px,
+                rgba(255, 255, 255, 0.03) 20px,
+                rgba(255, 255, 255, 0.03) 40px
+            );
+            animation: drift 30s linear infinite;
+        }
+
+        @keyframes drift {
+            0% { transform: translate(0, 0); }
+            100% { transform: translate(50px, 50px); }
+        }
+
+        .cta-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .cta-final h2 {
+            font-size: clamp(40px, 6vw, 64px);
+            font-weight: 800;
+            margin-bottom: 24px;
+        }
+
+        .cta-final p {
+            font-size: 20px;
+            margin-bottom: 48px;
+            opacity: 0.95;
+        }
+
+        .contact-options {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 24px;
+        }
+
+        .phone-btn {
+            font-size: 20px;
+            padding: 24px 56px;
+            background: var(--white);
+            color: var(--primary);
+        }
+
+        .phone-btn:hover {
+            background: var(--light);
+            transform: translateY(-4px) scale(1.05);
+        }
+
+        .email-link {
+            color: var(--white);
+            text-decoration: none;
+            opacity: 0.9;
+            transition: opacity 0.3s ease;
+        }
+
+        .email-link:hover {
+            opacity: 1;
+        }
+
+        /* FOOTER */
+        footer {
+            background: var(--dark);
+            padding: 48px 0 32px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: center;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 32px;
+            justify-content: center;
+            margin-bottom: 24px;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: var(--gray);
+            text-decoration: none;
+            font-size: 14px;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--primary);
+        }
+
+        .copyright {
+            color: var(--gray);
+            font-size: 14px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 1024px) {
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 48px;
+            }
+
+            .solution-grid {
+                grid-template-columns: 1fr;
+                gap: 48px;
+            }
+
+            .timeline::before {
+                left: 24px;
+            }
+
+            .timeline-item {
+                grid-template-columns: 1fr;
+                padding-left: 72px;
+            }
+
+            .timeline-item:nth-child(even) .timeline-content {
+                order: 1;
+            }
+
+            .timeline-number {
+                left: 24px;
+                transform: translateX(0);
+            }
+        }
+
+        @media (max-width: 768px) {
+            section {
+                padding: 80px 0;
+            }
+
+            .stats-row {
+                flex-direction: column;
+                gap: 32px;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .metric-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .stats-display {
+                grid-template-columns: 1fr;
+            }
+
+            .stat-display:not(:last-child)::after {
+                width: 64px;
+                height: 2px;
+                left: 50%;
+                transform: translateX(-50%);
+                top: auto;
+                bottom: -16px;
+            }
+
+            .offers-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .offer-card.featured {
+                transform: scale(1);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- HERO -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div>
+                    <div class="badge">
+                        🚀 Votre Restaurant au Sommet de Google
+                    </div>
+                    <h1>
+                        Propulsez votre restaurant
+                        <span class="gradient-text">en TOP 3 Google</span>
+                    </h1>
+                    <p class="subtitle">
+                        Arrêtez de perdre des clients au profit de vos concurrents. 
+                        Notre système optimise votre visibilité Google pour attirer plus de clients locaux.
+                    </p>
+                    
+                    <div class="stats-row">
+                        <div class="stat-item">
+                            <h3>15j</h3>
+                            <p>Mise en place</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>TOP 3</h3>
+                            <p>Objectif</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>1200€</h3>
+                            <p>À partir de</p>
+                        </div>
+                    </div>
+
+                    <div class="cta-buttons">
+                        <a href="#offres" class="btn btn-primary">
+                            Voir les offres 🔥
+                        </a>
+                        <a href="#processus" class="btn btn-secondary">
+                            Comment ça marche ?
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="visual-card">
+                        <div class="metric-grid">
+                            <div class="metric">
+                                <div class="metric-value">1 Mois</div>
+                                <div class="metric-label">Accompagnement</div>
+                            </div>
+                            <div class="metric">
+                                <div class="metric-value">15j</div>
+                                <div class="metric-label">Délai</div>
+                            </div>
+                            <div class="metric">
+                                <div class="metric-value">TOP 3</div>
+                                <div class="metric-label">Position</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROBLEMS -->
+    <section class="problems">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">LE PROBLÈME</div>
+                <h2 class="section-title">Votre restaurant est invisible sur Google</h2>
+                <p class="section-desc">
+                    Vos clients potentiels vous cherchent, mais trouvent vos concurrents avant vous
+                </p>
+            </div>
+
+            <div class="problems-grid">
+                <div class="problem-card">
+                    <div class="problem-number">01</div>
+                    <h3>Visibilité insuffisante</h3>
+                    <p>Vos clients potentiels ne vous trouvent pas sur Google Maps. Les 3 premiers résultats capturent 75% des clics.</p>
+                </div>
+
+                <div class="problem-card">
+                    <div class="problem-number">02</div>
+                    <h3>Perte de revenus</h3>
+                    <p>Vos concurrents captent les clients que vous pourriez servir. Chaque jour sans optimisation coûte de l'argent.</p>
+                </div>
+
+                <div class="problem-card">
+                    <div class="problem-number">03</div>
+                    <h3>Manque de temps</h3>
+                    <p>Entre la gestion quotidienne et le service, vous n'avez pas les ressources pour maîtriser le référencement.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOLUTION -->
+    <section class="solution">
+        <div class="container">
+            <div class="solution-grid">
+                <div class="solution-visual">
+                    <div class="stats-display">
+                        <div class="stat-display">
+                            <h4>1 Mois</h4>
+                            <p>Accompagnement</p>
+                        </div>
+                        <div class="stat-display">
+                            <h4>15j</h4>
+                            <p>Mise en place</p>
+                        </div>
+                        <div class="stat-display">
+                            <h4>TOP 3</h4>
+                            <p>Objectif</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="section-tag">LA SOLUTION</div>
+                    <h2 class="section-title">Notre méthode éprouvée</h2>
+                    <p class="section-desc" style="max-width: 100%; text-align: left; margin: 0;">
+                        Système complet clés en main. Vous n'avez rien à faire, 
+                        on s'occupe de tout de A à Z pour maximiser votre visibilité locale.
+                    </p>
+
+                    <ul class="feature-list">
+                        <li>Optimisation complète de votre fiche Google Business</li>
+                        <li>Système optimisé pour recevoir des avis clients</li>
+                        <li>Photos professionnelles et description optimisée</li>
+                        <li>Référencement local ultra-ciblé sur votre zone</li>
+                        <li>Suivi quotidien de votre position et ajustements</li>
+                    </ul>
+
+                    <a href="#offres" class="btn btn-primary">
+                        Démarrer maintenant →
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- OFFERS -->
+    <section id="offres" class="offers">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">NOS OFFRES</div>
+                <h2 class="section-title">Choisissez votre formule</h2>
+                <p class="section-desc">
+                    Solutions sur mesure pour votre restaurant
+                </p>
+            </div>
+
+            <div class="offers-grid">
+                <div class="offer-card">
+                    <div class="offer-tag">Fast-Food</div>
+                    <h3>Pack Express</h3>
+                    <div class="price">1 200€</div>
+                    <p class="offer-desc">
+                        Parfait pour kebabs, burgers, pizzerias, tacos
+                    </p>
+                    <ul class="offer-features">
+                        <li>Optimisation Google Business complète</li>
+                        <li>Système optimisé pour recevoir des avis</li>
+                        <li>Ajout de photos optimisées</li>
+                        <li>Copywriting description & posts</li>
+                        <li>Description et catégories SEO</li>
+                        <li>Optimisation horaires et attributs</li>
+                        <li>Posts Google réguliers (1 mois)</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary offer-cta">
+                        Commander →
+                    </a>
+                </div>
+
+                <div class="offer-card featured">
+                    <div class="popular-badge">PLUS POPULAIRE</div>
+                    <div class="offer-tag">Restaurant</div>
+                    <h3>Pack Premium</h3>
+                    <div class="price">2 990€</div>
+                    <p class="offer-desc">
+                        Solution complète pour restaurants gastronomiques
+                    </p>
+                    <ul class="offer-features">
+                        <li>Tout du Pack Express</li>
+                        <li>Système optimisé pour recevoir des avis</li>
+                        <li>Shooting photo professionnel</li>
+                        <li>Landing page réservation</li>
+                        <li>Gestion Instagram (1 mois)</li>
+                        <li>Référencement local avancé</li>
+                        <li>Suivi et optimisations inclus</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary offer-cta">
+                        Commander →
+                    </a>
+                </div>
+
+                <div class="offer-card">
+                    <div class="offer-tag">Identité visuelle</div>
+                    <h3>Charte Graphique</h3>
+                    <div class="price">1 000€</div>
+                    <p class="offer-desc">
+                        Logo, cartes de visite, menus, télé, réseaux sociaux
+                    </p>
+                    <ul class="offer-features">
+                        <li>Logo professionnel</li>
+                        <li>Carte de visite</li>
+                        <li>Templates menu restaurant</li>
+                        <li>Menu télé (écran TV)</li>
+                        <li>Kits réseaux sociaux</li>
+                        <li>Charte graphique PDF complète</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary offer-cta">
+                        Commander →
+                    </a>
+                </div>
+
+                <div class="offer-card" style="border-color: var(--accent); opacity: 0.7;">
+                    <div class="popular-badge" style="background: var(--accent); color: var(--dark);">DISPONIBLE DANS 2 MOIS</div>
+                    <div class="offer-tag" style="color: var(--accent);">Pack Ultime</div>
+                    <h3>Site + Charte</h3>
+                    <div class="price" style="color: var(--accent);">Sur RDV</div>
+                    <p class="offer-desc">
+                        Solution complète site web + identité visuelle
+                    </p>
+                    <ul class="offer-features">
+                        <li>Site web complet sur-mesure</li>
+                        <li>Système de réservation intégré</li>
+                        <li>Charte graphique complète</li>
+                        <li>Logo + tous supports print</li>
+                        <li>Menu télé dynamique</li>
+                        <li>Support prioritaire 6 mois</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary offer-cta" style="background: var(--accent); color: var(--dark); opacity: 0.6; pointer-events: none;">
+                        Bientôt disponible
+                    </a>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 64px;">
+                <p style="color: var(--gray); font-size: 16px;">
+                    Possibilité de paiement en plusieurs fois sur tous nos packs
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section id="processus" class="process">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">PROCESSUS</div>
+                <h2 class="section-title">Comment on fait ça ?</h2>
+                <p class="section-desc">
+                    Un système rodé pour propulser votre restaurant
+                </p>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-number">1</div>
+                    <div class="timeline-content">
+                        <div class="timeline-tag">Jour 1</div>
+                        <h3>Audit & Accès</h3>
+                        <p>
+                            On analyse votre position actuelle sur Google et vos concurrents. 
+                            Vous nous donnez accès à votre Google Business (on vous guide).
+                        </p>
+                    </div>
+                    <div></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-number">2</div>
+                    <div></div>
+                    <div class="timeline-content">
+                        <div class="timeline-tag">Jours 2-4</div>
+                        <h3>Optimisation Complète</h3>
+                        <p>
+                            On optimise votre fiche : description killer, horaires, catégories, 
+                            attributs, posts, photos. Tout est fait pour plaire à Google.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-number">3</div>
+                    <div class="timeline-content">
+                        <div class="timeline-tag">Jours 5-8</div>
+                        <h3>Optimisation Avis</h3>
+                        <p>
+                            On met en place un système optimisé pour faciliter la réception 
+                            d'avis clients authentiques et améliorer votre réputation en ligne.
+                        </p>
+                    </div>
+                    <div></div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-number">4</div>
+                    <div></div>
+                    <div class="timeline-content">
+                        <div class="timeline-tag">Phase finale</div>
+                        <h3>Livraison & Suivi</h3>
+                        <p>
+                            Votre fiche est optimisée et activée. On vous envoie le rapport complet. 
+                            Suivi inclus pendant 30 jours avec ajustements si nécessaire.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">FAQ</div>
+                <h2 class="section-title">Questions fréquentes</h2>
+            </div>
+
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Comment fonctionne votre système ?
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            On optimise tous les aspects de votre fiche Google Business : description, 
+                            catégories, photos, avis, posts, attributs. Notre méthode complète 
+                            permet d'améliorer significativement votre visibilité locale.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Comment fonctionne le système d'avis ?
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            On met en place un système optimisé qui facilite la collecte d'avis 
+                            de vos vrais clients. Cela inclut des stratégies pour encourager vos 
+                            clients satisfaits à laisser leur avis de manière naturelle et conforme.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Combien de temps ça prend de mon côté ?
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            30 minutes maximum. Le temps de nous donner accès à votre Google Business 
+                            (on vous guide par téléphone). Après, on s'occupe de tout. Vous n'avez 
+                            rien d'autre à faire.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Ça marche dans toutes les villes ?
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            Oui, partout en France. Le référencement local fonctionne 
+                            efficacement dans toutes les villes, des grandes métropoles 
+                            aux villes de province.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Puis-je payer en plusieurs fois ?
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            Oui, on propose un paiement en 2 fois sans frais : 50% au démarrage, 
+                            50% après livraison des résultats. Pour les restaurants, possibilité 
+                            de payer en 3 fois.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Que se passe-t-il après la livraison ?
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            Le suivi de 30 jours est inclus dans tous nos packs. On continue d'optimiser 
+                            et d'ajuster votre fiche selon les résultats pour garantir les meilleurs performances.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section id="contact" class="cta-final">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Prêt à dominer Google Maps ?</h2>
+                <p>
+                    Réservez votre créneau pour un audit gratuit de votre visibilité
+                </p>
+                <div class="contact-options">
+                    <a href="tel:+33766606472" class="btn btn-primary phone-btn">
+                        📞 07 66 60 64 72
+                    </a>
+                    <a href="mailto:contact@boostly.fr" class="email-link">
+                        Ou écrivez-nous : contact@boostly.fr
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-links">
+                <a href="#">Mentions légales</a>
+                <a href="#">CGV</a>
+                <a href="#">Politique de confidentialité</a>
+                <a href="#">Contact</a>
+            </div>
+            <div class="copyright">
+                <p>© 2025 Boostly. Tous droits réservés.</p>
+                <p style="margin-top: 8px; font-size: 13px;">
+                    Optimisation Google Business pour restaurants et commerces locaux
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // FAQ Accordion
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const item = question.parentElement;
+                const isActive = item.classList.contains('active');
+                
+                document.querySelectorAll('.faq-item').forEach(i => {
+                    i.classList.remove('active');
+                });
+                
+                if (!isActive) {
+                    item.classList.add('active');
+                }
+            });
+        });
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.problem-card, .offer-card, .timeline-content').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
